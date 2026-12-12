@@ -200,7 +200,7 @@ dropZone.addEventListener("dragover", event => {
 
     event.preventDefault();
 
-    dropZone.classList.add("dragover");
+    dropZone.classList.ad("dragover");
 
 });
 
